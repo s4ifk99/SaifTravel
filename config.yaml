@@ -1,0 +1,10 @@
+ollama:
+  model: llama3.2
+  base_url: http://localhost:11434
+vpn:
+  regions:
+  - US
+  - UK
+  - DE
+amadeus:
+  use_test_api: true
