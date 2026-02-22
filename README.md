@@ -1,4 +1,4 @@
-# Clawdbot
+# SaifTravel x Clawdbot
 
 Clawdbot is a **local CLI virtual assistant** that finds low-cost flights. It uses **Ollama** for conversation, the **Amadeus** API for flight search, and can cycle through **Surfshark VPN** regions to compare prices across countries.
 
